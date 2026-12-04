@@ -1,0 +1,195 @@
+@media (min-width: 1500px) {
+  .hero {
+    padding-block: 115px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .shell {
+    width: calc(100% - 56px);
+  }
+
+  .hero {
+    gap: 28px;
+    padding-block: 65px;
+  }
+
+  h1 {
+    font-size: 56px;
+    letter-spacing: -3px;
+  }
+
+  .artwork {
+    height: 330px;
+  }
+
+  .hero-actions {
+    gap: 20px;
+  }
+
+  .project-address {
+    display: none;
+  }
+
+  .featured-copy {
+    flex: 1;
+  }
+
+  .about-strip {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 30px;
+  }
+}
+
+@media (max-width: 640px) {
+  .shell {
+    width: calc(100% - 40px);
+  }
+
+  .site-header {
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-block: 22px;
+  }
+
+  .wordmark {
+    font-size: 17px;
+  }
+
+  .header-link {
+    margin-left: auto;
+  }
+
+  .navigation {
+    order: 3;
+    width: 100%;
+  }
+
+  .navigation a {
+    flex: 1;
+    justify-content: center;
+    min-height: 44px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-block: 48px;
+  }
+
+  h1 {
+    font-size: clamp(42px, 10.5vw, 64px);
+    letter-spacing: -2.5px;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    margin-bottom: 24px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .desktop-break {
+    display: none;
+  }
+
+  .hero-actions {
+    gap: 24px;
+  }
+
+  .artwork {
+    height: 280px;
+  }
+
+  .about-strip {
+    gap: 28px 18px;
+  }
+
+  .about-strip>p {
+    grid-column: 1 / -1;
+  }
+
+  .about-strip>div {
+    font-size: 13px;
+  }
+
+  .featured-section {
+    padding-block: 45px;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+
+  .section-heading {
+    align-items: start;
+  }
+
+  .section-heading>.text-link {
+    padding-top: 3px;
+    white-space: nowrap;
+    font-size: 12px;
+  }
+
+  .section-heading .eyebrow {
+    font-size: 9px;
+  }
+
+  .featured-project {
+    flex-wrap: wrap;
+    padding: 23px;
+    gap: 18px;
+  }
+
+  .featured-copy h3 {
+    font-size: 32px;
+  }
+
+  .site-footer {
+    flex-wrap: wrap;
+    gap: 20px;
+    line-height: 1.6;
+  }
+
+  .footer-note {
+    width: 100%;
+  }
+
+  .projects-main {
+    padding-block: 48px;
+  }
+
+  .projects-intro {
+    margin-bottom: 45px;
+  }
+
+  .project-preview {
+    min-height: 260px;
+    padding: 20px;
+  }
+
+  .preview-bottom {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .project-art {
+    letter-spacing: -4px;
+  }
+
+  .project-card-body {
+    padding: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
