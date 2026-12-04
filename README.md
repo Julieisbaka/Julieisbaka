@@ -22,5 +22,8 @@ links back to the home page at `https://julieisbaka.dev/`. It has no external
 assets, so it also works for missing URLs in nested directories.
 
 The [Pages workflow](.github/workflows/deploy-pages.yml) publishes the website,
-including `404.html`, on pushes to `main` or manual runs. Enable **Settings >
-Pages > Source > GitHub Actions** before deploying.
+including `404.html`, [robots.txt](robots.txt), and [sitemap.xml](sitemap.xml),
+on pushes to `main` or manual runs. The robots file permits all crawlers. Update
+the sitemap and the workflow's published files when adding or removing public
+pages; don't include the 404 page. Enable **Settings > Pages > Source > GitHub
+Actions** before deploying.
