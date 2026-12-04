@@ -12,6 +12,7 @@ I like math. I like to code.
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: Math is the best thing ever!
 
+<<<<<<< HEAD
 ![Profile icon](Profile.png)
 
 ## Website
@@ -27,3 +28,6 @@ on pushes to `main` or manual runs. The robots file permits all crawlers. Update
 the sitemap and the workflow's published files when adding or removing public
 pages; don't include the 404 page. Enable **Settings > Pages > Source > GitHub
 Actions** before deploying.
+=======
+![Profile icon](Profile.png)
+>>>>>>> 1b8b8a0c30a5a35ce7d6d574605f92673d59c250
