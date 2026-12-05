@@ -15,3 +15,9 @@ I like math. I like to code.
 - ⚡ Fun fact: Math is the best thing ever!
 
 ![Profile icon](Profile.png)
+
+The homepage artwork plots the complex function `(1 + 1/z)^(i*pi*z)` by mapping
+grid lines over `-10 <= Re(z), Im(z) <= 10`, using the principal complex
+logarithm and GeoGebra's lower-side value on its branch cut.
+Drag or use the arrow keys to pan; scroll, press + or -, or use the buttons to
+zoom. The Reset button restores the initial view.

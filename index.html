@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="components.css">
   <link rel="stylesheet" href="responsive.css">
   <script src="webmcp.js" defer></script>
+  <script src="graph.js" defer></script>
 </head>
 
 <body>
@@ -41,9 +42,16 @@
       </div>
       <figure class="artwork">
         <div class="artwork-top"><span>AN EXERCISE IN CURIOSITY</span></div>
-        <img src="Profile.png" alt="An intricate mathematical drawing of intersecting circles and curves" width="3000"
-          height="1300">
-        <figcaption>Math meets imagination.</figcaption>
+        <canvas id="complex-graph" tabindex="0" role="group"
+          aria-label="Interactive complex graph of (1 + 1/z) to the power i pi z"
+          aria-describedby="graph-instructions">The graph requires canvas support.</canvas>
+        <div class="graph-controls" role="group" aria-label="Graph zoom controls">
+          <button type="button" id="graph-zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" id="graph-zoom-out" aria-label="Zoom out">−</button>
+          <button type="button" id="graph-reset">Reset</button>
+        </div>
+        <noscript>The graph requires JavaScript.</noscript>
+        <figcaption id="graph-instructions">Drag or use arrow keys to pan; scroll or use + / − to zoom.</figcaption>
       </figure>
     </section>
 
