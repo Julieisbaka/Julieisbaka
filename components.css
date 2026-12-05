@@ -107,8 +107,7 @@ h1 {
   pointer-events: none;
 }
 
-.artwork-top span,
-.artwork figcaption {
+.artwork-top span {
   background: #e5eaf1;
 }
 
@@ -162,6 +161,9 @@ h1 {
   justify-content: space-between;
   gap: 10px;
   z-index: 1;
+  padding: 5px 8px;
+  border-radius: 4px;
+  background: var(--paper);
   font-size: 12px;
   pointer-events: none;
 }
